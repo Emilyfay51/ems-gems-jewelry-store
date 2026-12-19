@@ -39,5 +39,5 @@ This project helped me strengthen my skills in ASP.NET Core, Razor Pages, Entity
 
 ## Author
 Emily Wisner  
-LinkedIn: linkedin.com/in/EmilyWisner  
+LinkedIn:https://www.linkedin.com/in/emily-wisner-4aa459254
 GitHub: github.com/Emilyfay51
