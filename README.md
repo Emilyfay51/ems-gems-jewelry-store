@@ -1,16 +1,24 @@
-# EMS Gems Jewelry Store
+EMS Gems Jewelry Store
 
-## Overview
-This project is a jewelry store web application built with ASP.NET Core Razor Pages. It was created as a final project to simulate an online storefront experience and demonstrate web development, database integration, and application structure.
+Overview
 
-## Features
-- Product display and listings
-- Store-style layout and navigation
-- Database integration using SQLite
-- Session support
-- Structured Razor Pages application
+EMS Gems is an academic jewelry store web application independently developed as a final project. Built with ASP.NET Core Razor Pages, it demonstrates how a small online storefront can be structured with database integration and session-based functionality.
 
-## Technologies Used
+Features
+
+- Product listings and product browsing
+- Product management
+- Product search and sorting
+- Session-based demonstration shopping cart
+- SQLite database integration with Entity Framework Core
+- Razor Pages layout and navigation
+
+Checkout and Project Scope
+
+This is a school project and a storefront demonstration, not a live e-commerce business. The checkout flow is for demonstration purposes only; it does not process real payments or orders. The project does not include live customer reviews.
+
+Technologies Used
+
 - C#
 - ASP.NET Core Razor Pages
 - Entity Framework Core
@@ -19,25 +27,32 @@ This project is a jewelry store web application built with ASP.NET Core Razor Pa
 - CSS
 - JavaScript
 
-## My Role
-I designed and developed this project, focusing on layout, usability, database connection, and building a structured web application.
+My Role
 
-## What I Learned
-This project helped me strengthen my skills in ASP.NET Core, Razor Pages, Entity Framework Core, database integration, and building organized web applications.
+I independently designed and developed the application, working on the storefront layout, user experience, application structure, and database integration.
 
-## Future Improvements
-- Add shopping cart functionality
-- Add checkout features
-- Improve UI/UX design
-- Add product filtering and search
+What I Learned
 
-## How to Run
-1. Open the project in Visual Studio
-2. Restore dependencies
-3. Run the application
-4. The app uses SQLite through Entity Framework Core and loads product data through the configured database connection
+This project strengthened my skills in C#, ASP.NET Core Razor Pages, Entity Framework Core, SQLite, session state, and building a structured web application.
 
-## Author
-Emily Wisner  
-LinkedIn:https://www.linkedin.com/in/emily-wisner-4aa459254
-GitHub: github.com/Emilyfay51
+Future Improvements
+
+- Expand and refine the checkout demonstration
+- Improve the user interface and responsive design
+- Add further product browsing and filtering enhancements
+- Add automated tests and additional validation
+
+How to Run
+
+1. Clone or download this repository.
+2. Open the solution in Visual Studio.
+3. Restore the NuGet dependencies.
+4. Run the application.
+5. The application uses SQLite through Entity Framework Core and its configured database connection.
+
+Author
+
+Emily Wisner
+
+- LinkedIn: https://www.linkedin.com/in/emily-wisner-4aa459254
+- GitHub: https://github.com/Emilyfay51
